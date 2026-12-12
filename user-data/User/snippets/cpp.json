@@ -32,5 +32,24 @@
 				"\treturn 0;",
 			"}"
 		],
-	}
+	},
+	"oj": {
+		"prefix": "oj",
+		"body": [
+			"#include <bits/stdc++.h>\n",
+			"using namespace std;\n",
+			"int main() {",
+				"\t$0",
+				"\treturn 0;",
+			"}"
+		],
+	},
+	"ojhead": {
+		"prefix": "ojhead",
+		"body": [
+			"#include <bits/stdc++.h>\n",
+			"using namespace std;\n",
+			"$0"
+		],
+	},
 }
